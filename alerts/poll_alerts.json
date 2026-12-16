@@ -8752,5 +8752,125 @@
     "ref_price": 119.1,
     "ref_time": "2026-12-14T14:31:00Z",
     "trade_time": "2026-12-14T14:48:45.12027952Z"
+  },
+  {
+    "time_et": "2026-12-16T09:31:01.037763-05:00",
+    "symbol": "SNDK",
+    "pct_change": 0.0317,
+    "window_minutes": 15,
+    "price": 88.77,
+    "ref_price": 86.04,
+    "ref_time": "2026-12-16T14:13:00Z",
+    "trade_time": "2026-12-16T14:31:01.161483125Z"
+  },
+  {
+    "time_et": "2026-12-16T09:35:01.067158-05:00",
+    "symbol": "STX",
+    "pct_change": 0.0303,
+    "window_minutes": 15,
+    "price": 560.46,
+    "ref_price": 543.99,
+    "ref_time": "2026-12-16T14:12:00Z",
+    "trade_time": "2026-12-16T14:35:00.573411854Z"
+  },
+  {
+    "time_et": "2026-12-16T09:37:16.029578-05:00",
+    "symbol": "STX",
+    "pct_change": 0.041,
+    "window_minutes": 15,
+    "price": 566.29,
+    "ref_price": 543.99,
+    "ref_time": "2026-12-16T14:12:00Z",
+    "trade_time": "2026-12-16T14:37:15.045802141Z"
+  },
+  {
+    "time_et": "2026-12-16T09:47:01.026308-05:00",
+    "symbol": "UNH",
+    "pct_change": 0.0326,
+    "window_minutes": 15,
+    "price": 338.64,
+    "ref_price": 327.955,
+    "ref_time": "2026-12-16T14:32:00Z",
+    "trade_time": "2026-12-16T14:46:58.763051267Z"
+  },
+  {
+    "time_et": "2026-12-16T09:49:01.076660-05:00",
+    "symbol": "CNC",
+    "pct_change": 0.0315,
+    "window_minutes": 15,
+    "price": 58.7,
+    "ref_price": 56.91,
+    "ref_time": "2026-12-16T14:34:00Z",
+    "trade_time": "2026-12-16T14:48:38.890394959Z"
+  },
+  {
+    "time_et": "2026-12-16T09:49:16.025500-05:00",
+    "symbol": "HUM",
+    "pct_change": 0.0307,
+    "window_minutes": 15,
+    "price": 415.855,
+    "ref_price": 403.48,
+    "ref_time": "2026-12-16T14:34:00Z",
+    "trade_time": "2026-12-16T14:49:12.475027737Z"
+  },
+  {
+    "time_et": "2026-12-16T10:10:01.032441-05:00",
+    "symbol": "BE",
+    "pct_change": 0.0311,
+    "window_minutes": 15,
+    "price": 190.345,
+    "ref_price": 184.61,
+    "ref_time": "2026-12-16T14:55:00Z",
+    "trade_time": "2026-12-16T15:09:59.970586207Z"
+  },
+  {
+    "time_et": "2026-12-16T10:10:16.032449-05:00",
+    "symbol": "SNDK",
+    "pct_change": 0.0306,
+    "window_minutes": 15,
+    "price": 91.3,
+    "ref_price": 88.59,
+    "ref_time": "2026-12-16T14:55:00Z",
+    "trade_time": "2026-12-16T15:10:16.153344754Z"
+  },
+  {
+    "time_et": "2026-12-16T10:11:01.074656-05:00",
+    "symbol": "AMD",
+    "pct_change": 0.0309,
+    "window_minutes": 15,
+    "price": 443.35,
+    "ref_price": 430.06,
+    "ref_time": "2026-12-16T14:56:00Z",
+    "trade_time": "2026-12-16T15:11:00.132907154Z"
+  },
+  {
+    "time_et": "2026-12-16T10:16:46.024438-05:00",
+    "symbol": "TRMB",
+    "pct_change": 0.0308,
+    "window_minutes": 15,
+    "price": 55.865,
+    "ref_price": 54.195,
+    "ref_time": "2026-12-16T15:01:00Z",
+    "trade_time": "2026-12-16T15:16:39.644268793Z"
+  },
+  {
+    "time_et": "2026-12-16T10:53:46.034370-05:00",
+    "symbol": "FICO",
+    "pct_change": 0.0314,
+    "window_minutes": 15,
+    "price": 642.41,
+    "ref_price": 622.86,
+    "ref_time": "2026-12-16T15:34:00Z",
+    "trade_time": "2026-12-16T15:53:41.636546228Z"
+  },
+  {
+    "time_et": "2026-12-16T13:58:16.039284-05:00",
+    "symbol": "JBL",
+    "pct_change": 0.0304,
+    "window_minutes": 15,
+    "price": 280.04,
+    "ref_price": 271.79,
+    "ref_time": "2026-12-16T18:43:00Z",
+    "trade_time": "2026-12-16T18:58:13.580690144Z"
   }
 ]
