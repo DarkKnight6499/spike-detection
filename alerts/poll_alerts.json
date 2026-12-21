@@ -9032,5 +9032,45 @@
     "ref_price": 261.14,
     "ref_time": "2026-12-17T15:06:00Z",
     "trade_time": "2026-12-17T15:21:46.315481935Z"
+  },
+  {
+    "time_et": "2026-12-21T09:45:46.036441-05:00",
+    "symbol": "TTWO",
+    "pct_change": 0.0313,
+    "window_minutes": 15,
+    "price": 212.515,
+    "ref_price": 206.06,
+    "ref_time": "2026-12-21T14:30:00Z",
+    "trade_time": "2026-12-21T14:45:37.556653142Z"
+  },
+  {
+    "time_et": "2026-12-21T10:00:01.113118-05:00",
+    "symbol": "MRNA",
+    "pct_change": 0.0305,
+    "window_minutes": 15,
+    "price": 240.64,
+    "ref_price": 233.525,
+    "ref_time": "2026-12-21T14:45:00Z",
+    "trade_time": "2026-12-21T14:59:55.649653729Z"
+  },
+  {
+    "time_et": "2026-12-21T10:14:16.046415-05:00",
+    "symbol": "TWLO",
+    "pct_change": 0.0312,
+    "window_minutes": 15,
+    "price": 176.88,
+    "ref_price": 171.53,
+    "ref_time": "2026-12-21T14:59:00Z",
+    "trade_time": "2026-12-21T15:14:14.112014934Z"
+  },
+  {
+    "time_et": "2026-12-21T14:46:46.036389-05:00",
+    "symbol": "CSGP",
+    "pct_change": 0.0336,
+    "window_minutes": 15,
+    "price": 32.45,
+    "ref_price": 31.395,
+    "ref_time": "2026-12-21T19:31:00Z",
+    "trade_time": "2026-12-21T19:46:44.46807122Z"
   }
 ]
