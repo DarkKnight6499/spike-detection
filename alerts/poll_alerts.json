@@ -9072,5 +9072,35 @@
     "ref_price": 31.395,
     "ref_time": "2026-12-21T19:31:00Z",
     "trade_time": "2026-12-21T19:46:44.46807122Z"
+  },
+  {
+    "time_et": "2026-12-23T09:44:46.196233-05:00",
+    "symbol": "SMCI",
+    "pct_change": 0.0307,
+    "window_minutes": 15,
+    "price": 26.54,
+    "ref_price": 25.75,
+    "ref_time": "2026-12-23T14:17:00Z",
+    "trade_time": "2026-12-23T14:44:44.272410852Z"
+  },
+  {
+    "time_et": "2026-12-23T09:45:01.197148-05:00",
+    "symbol": "COHR",
+    "pct_change": 0.0359,
+    "window_minutes": 15,
+    "price": 250.34,
+    "ref_price": 241.66,
+    "ref_time": "2026-12-23T14:30:00Z",
+    "trade_time": "2026-12-23T14:45:00.018644842Z"
+  },
+  {
+    "time_et": "2026-12-23T09:45:01.197148-05:00",
+    "symbol": "HPE",
+    "pct_change": 0.0306,
+    "window_minutes": 15,
+    "price": 49.54,
+    "ref_price": 48.07,
+    "ref_time": "2026-12-23T14:30:00Z",
+    "trade_time": "2026-12-23T14:44:58.339458498Z"
   }
 ]
