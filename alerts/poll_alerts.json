@@ -9102,5 +9102,25 @@
     "ref_price": 48.07,
     "ref_time": "2026-12-23T14:30:00Z",
     "trade_time": "2026-12-23T14:44:58.339458498Z"
+  },
+  {
+    "time_et": "2026-12-24T09:37:01.177841-05:00",
+    "symbol": "SNDK",
+    "pct_change": 0.0322,
+    "window_minutes": 15,
+    "price": 89.68,
+    "ref_price": 86.88,
+    "ref_time": "2026-12-24T14:21:00Z",
+    "trade_time": "2026-12-24T14:37:02.163285858Z"
+  },
+  {
+    "time_et": "2026-12-24T09:38:16.200133-05:00",
+    "symbol": "SNDK",
+    "pct_change": 0.0431,
+    "window_minutes": 15,
+    "price": 90.625,
+    "ref_price": 86.88,
+    "ref_time": "2026-12-24T14:21:00Z",
+    "trade_time": "2026-12-24T14:38:17.233918304Z"
   }
 ]
